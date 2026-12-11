@@ -29,5 +29,6 @@ test-results
 !/.gitignore
 !/.github/
 !/.github/**
+!/CHANGELOG.md
 !/scripts/
 !/scripts/**
